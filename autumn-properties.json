@@ -1,42 +1,6 @@
 {
-  "winow": {
-    "АвтоСтарт": true,
-    "Порт": 3333
-  },
-  "vault": {
-    "addr": "https://vault.local/",
-    "token": "hvs.токен"
-  },
-  "НастройкиРепо": [
-    {
-      "Тип": "vault",
-      "Запрос": "v1/1C/repo",
-      "ДобавлятьИмяПроекта": true,
-      "Приоритет": 1
+    "winow": {
+        "АвтоСтарт": true,
+        "Порт": 80
     }
-  ],
-  "logos": {
-    "logger": {
-      "rootLogger": {
-        "level": "DEBUG",
-        "appenders": [
-          "logfile",
-          "console"
-        ]
-      }
-    },
-    "appender": {
-      "logfile": {
-        "type": "ВыводЛогаВФайл",
-        "file": "log.txt"
-      },
-      "console": {
-        "type": "ВыводЛогаВКонсоль"
-      }
-    }
-  },
-  "ИмяФайлаЛога": "log.txt",
-  "СемафорОчисткиЛога": "needclear.txt",
-  "СемафорЗапуска": "needstart.txt",
-  "СемафорОбновления": "needupdate.txt"
 }
